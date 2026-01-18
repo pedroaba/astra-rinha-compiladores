@@ -1,0 +1,5 @@
+print(if (false) {
+  10009
+} else {
+  90
+})

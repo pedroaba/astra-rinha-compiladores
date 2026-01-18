@@ -1,0 +1,32 @@
+{
+  "name": "rinha-compiladores",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run index.ts",
+    "dev:print": "rinha examples/print.rinha > examples/print.json && bun run index.ts --file examples/print.json",
+    "dev:sum": "rinha examples/sum.rinha > examples/sum.json && bun run index.ts --file examples/sum.json",
+    "dev:let": "rinha examples/let.rinha > examples/let.json && bun run index.ts --file examples/let.json",
+    "dev:combination": "rinha examples/combination.rinha > examples/combination.json && bun run index.ts --file examples/combination.json",
+    "dev:fib": "rinha examples/fib.rinha > examples/fib.json && bun run index.ts --file examples/fib.json"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.3",
+    "@eslint/js": "^9.39.2",
+    "@types/bun": "latest",
+    "@typescript-eslint/eslint-plugin": "^8.53.0",
+    "@typescript-eslint/parser": "^8.53.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-simple-import-sort": "^12.1.1",
+    "prettier": "^3.8.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
